@@ -4,4 +4,4 @@ I have no idea what to put here but i also don't want to leave it blank so i'll 
 
 ### Contact Me
 - LinkedIn: https://www.linkedin.com/in/henrykunzler  
-- Email: `244843437+wretzel@users.noreply.github.com`
+- Email: wretzel.dev@gmail.com
