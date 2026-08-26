@@ -1,7 +1,8 @@
-### Hello, i'm wretzel.
+### Hello, I'm wretzel.
 
-I have no idea what to put here but i also don't want to leave it blank so i'll just put this.
+I build embedded systems, multi‑processor devices, and wireless exploration tools.
 
-### Contact Me
-- LinkedIn: https://www.linkedin.com/in/henrykunzler  
+### Contact
+- Portfolio: https://wretzel.dev
+- LinkedIn: https://www.linkedin.com/in/henrykunzler
 - Email: wretzel.dev@gmail.com
